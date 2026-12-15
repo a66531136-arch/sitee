@@ -271,7 +271,7 @@ td.hot{color:var(--brand);font-weight:700}
 
 /* flow: ad -> WhatsApp */
 .flow .grid2{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
-.fsteps{list-style:none;margin-top:26px;display:grid;gap:12px;counter-reset:fs}
+.fsteps{list-style:none;margin-top:26px;display:grid;grid-template-columns:repeat(2,1fr);gap:12px;counter-reset:fs}@media (max-width:760px){.fsteps{grid-template-columns:1fr}}
 .fsteps li{display:grid;grid-template-columns:40px 1fr;gap:14px;align-items:start;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
 .fsteps li::before{counter-increment:fs;content:counter(fs);width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--tint);color:var(--brand);font:700 17px 'Onest',sans-serif}
 .fsteps b{display:block;font-family:'Onest',sans-serif;font-size:17px}.fsteps span{color:var(--soft);font-size:15px}
@@ -373,7 +373,7 @@ td.hot{color:var(--brand);font-weight:700}
 </section>
 
 <section id="flow" class="flow">
-  <div class="wrap grid2">
+  <div class="wrap">
     <div class="rv">
       <p class="kicker"><i></i><span data-i18n="w0">How it works</span></p>
       <h2 data-i18n="w1">The inquiry lands in your WhatsApp. Not in a spreadsheet.</h2>
@@ -383,18 +383,6 @@ td.hot{color:var(--brand);font-weight:700}
         <li><div><b data-i18n="w4">Your manager answers with a script</b><span data-i18n="w4s">I give you the first-reply script so a question turns into a visit.</span></div></li>
         <li><div><b data-i18n="w5">Every week you see the numbers</b><span data-i18n="w5s">How many inquiries, how many customers, what one customer cost.</span></div></li>
       </ol>
-    </div>
-    <div class="rv" aria-hidden="true">
-      <div class="phone"><div class="scr">
-        <div class="wtop"><span class="av">B</span><div><b data-i18n="w6">Your business</b><small>online</small></div></div>
-        <div class="chat">
-          <span class="chip" data-i18n="w7">Today</span>
-          <div class="msg in"><span class="ad" data-i18n="w8">From an Instagram ad</span><span data-i18n="w9">Hi! Saw your ad. Do you have a spot for January?</span><time>10:42</time></div>
-          <div class="msg out"><span data-i18n="w10">Hello! Yes, there are spots. What time suits you better — morning or evening?</span><time>10:43</time></div>
-          <div class="msg in"><span data-i18n="w11">Evening, after 6 pm</span><time>10:45</time></div>
-          <div class="msg out"><span data-i18n="w12">Booked you for Thursday 18:30. We’ll send the address 👍</span><time>10:46</time></div>
-        </div>
-      </div><p class="cap" data-i18n="w13">Illustration of a typical chat</p></div>
     </div>
   </div>
 </section>
